@@ -1,0 +1,123 @@
+Name,City,Role,Salary,Comment
+Anna,Moscow,Developer,180000,"Likes TypeScript, JavaScript and CSV"
+Boris,Kazan,Designer,145000,"He said ""Everything is ready"""
+Vera,Saint Petersburg,Analyst,160000,"First line
+Second line"
+Denis,Novosibirsk,Tester,130000,
+Maya Chen,Moscow,Developer,245000,"Maintains the import pipeline, including quoted fields and large files."
+Leo Miller,Kazan,Support Engineer,138000,Reproduces import issues from customer samples.
+Nina Green,Perm,Designer,156000,Tests new layouts with keyboard users.
+Owen Clark,Tomsk,Developer,172000,Builds the search interface.
+Iris Reed,Samara,Technical Writer,139000,Reviews the getting started guide.
+Felix Park,Novosibirsk,Data Engineer,192000,Maintains the nightly exports.
+Chloe Baker,Moscow,Product Manager,208000,Coordinates the reporting release.
+Noah Bell,Saint Petersburg,Tester,142000,"Covers tabs, empty fields and line breaks."
+Tessa Gray,Yekaterinburg,Analyst,164000,Checks weekly retention figures.
+Hugo Lane,Kazan,Developer,188000,Owns the settings editor.
+Mila Fox,Perm,Support Engineer,136000,
+Evan Cole,Tomsk,Developer,175000,"Added the ""Copy cell"" command."
+Lily Evans,Samara,Designer,150000,Draws the table toolbar icons.
+Adam Shaw,Moscow,Security Engineer,205000,Reviews extension permissions.
+Zoe Carter,Saint Petersburg,Data Engineer,182000,Documents the event schema.
+Finn Ward,Novosibirsk,Tester,136000,Checks search after the document changes.
+Ada Scott,Yekaterinburg,Developer,184000,Works on keyboard navigation.
+Jules Price,Kazan,Product Manager,198000,Tracks feedback on sorting.
+Ruby Ross,Perm,Technical Writer,142000,Maintains the keyboard shortcut reference.
+Luke King,Tomsk,Analyst,159000,Builds the weekly usage report.
+Elena Moore,Samara,Developer,177000,Improves tab-separated imports.
+Oscar Boyd,Moscow,Platform Engineer,217000,Maintains the build runners.
+Lucy Watts,Saint Petersburg,Designer,153000,Checks dark theme contrast.
+Max Brooks,Novosibirsk,Support Engineer,140000,Helps customers choose an encoding.
+Alma West,Yekaterinburg,Tester,134000,"Exercises search, reset and refresh."
+Theo May,Kazan,Data Engineer,189000,Backfills missing event dates.
+Eva Wells,Perm,Analyst,161000,
+Omar Grant,Tomsk,Developer,179000,Adds fixtures for numeric sorting.
+Mia Hayes,Samara,Product Manager,204000,Prioritizes requests from support.
+Arlo Young,Moscow,Security Engineer,209000,Reviews third-party dependencies.
+Clara Dean,Saint Petersburg,Technical Writer,147000,Edits sample walkthroughs.
+Ian Cross,Novosibirsk,Developer,186000,Maintains the pagination controls.
+Nora Day,Yekaterinburg,Designer,158000,Reviews cell focus indicators.
+Alex Frost,Kazan,Tester,139000,Checks how the table handles blank files.
+Rose Miles,Perm,Data Engineer,193000,Maintains the data quality dashboard.
+Eli Wood,Tomsk,Support Engineer,137000,Triages reports from desktop users.
+June Hale,Samara,Developer,182000,Improves parsing of escaped quotes.
+Sam Hunt,Moscow,Product Manager,213000,Plans the next editor release.
+Grace Hill,Saint Petersburg,Analyst,168000,Measures time spent reviewing imports.
+Ben Ellis,Novosibirsk,Platform Engineer,201000,Maintains test environments.
+Liv Cook,Yekaterinburg,Technical Writer,143000,"Documents the ""Open Table"" command."
+Jack Lowe,Kazan,Developer,191000,Reviews changes to the record index.
+Leah Page,Perm,Tester,137000,Tests empty cells in filtered results.
+Eric Neal,Tomsk,Designer,151000,Studies how users find the search box.
+Sara Quinn,Samara,Data Engineer,195000,Monitors daily warehouse snapshots.
+Ryan Cole,Moscow,Support Engineer,149000,Creates small files for bug reports.
+Ida Lewis,Saint Petersburg,Developer,196000,
+Cole Mason,Novosibirsk,Analyst,162000,Checks regional adoption trends.
+Emma Long,Yekaterinburg,Product Manager,202000,Coordinates the accessibility review.
+Neil Moss,Kazan,Security Engineer,198000,Reviews release tooling updates.
+Lena Hart,Perm,Technical Writer,145000,Maintains the file format guide.
+Paul Birch,Tomsk,Tester,135000,Checks cursor placement in text view.
+Orla Snow,Samara,Developer,178000,"Profiles large files.
+Tracks peak memory during search."
+Drew Blair,Moscow,Designer,169000,Reviews narrow editor layouts.
+Erin Knox,Saint Petersburg,Data Engineer,197000,Improves duplicate record checks.
+Luis Vale,Novosibirsk,Support Engineer,141000,Reviews incoming feature requests.
+Beth Lake,Yekaterinburg,Analyst,167000,Studies how teams use filters.
+Tom Wade,Kazan,Platform Engineer,204000,Keeps the integration tests running.
+Amelia Finch,Perm,Developer,183000,Improves copy and paste handling.
+Kai Hunt,Tomsk,Tester,138000,Verifies quoted headers in TSV files.
+Esme Ford,Samara,Technical Writer,146000,Edits the troubleshooting guide.
+Hana Fields,Moscow,Product Manager,216000,Plans the next customer interviews.
+Leon Stone,Saint Petersburg,Developer,199000,Maintains live document updates.
+Faye Banks,Novosibirsk,Designer,155000,"Checks focus order, labels and tooltips."
+Ivan Blake,Yekaterinburg,Data Engineer,194000,Reviews schema changes for exports.
+Mae Rivers,Kazan,Support Engineer,140000,Investigates mismatched column counts.
+Otto Ford,Perm,Analyst,163000,
+Dana Owen,Tomsk,Security Engineer,199000,Reviews bundled scripts.
+Remy Flynn,Samara,Developer,187000,Handles the file size setting.
+Isla York,Moscow,Platform Engineer,220000,Updates the release pipeline.
+Joel Hart,Saint Petersburg,Tester,144000,Verifies saved panel settings.
+Rosa Frost,Novosibirsk,Technical Writer,141000,Maintains the keyboard examples.
+Pavel Gray,Yekaterinburg,Product Manager,205000,Coordinates the formatting update.
+Lina Clark,Kazan,Developer,181000,Tests the record jump command.
+Alexis Stone,Perm,Designer,159000,Designs the empty results message.
+Sean Dale,Tomsk,Data Engineer,188000,Validates incoming partner files.
+Jane York,Samara,Support Engineer,143000,Tracks resolved import problems.
+Troy Carr,Moscow,Analyst,171000,Measures release adoption.
+Pearl Lee,Saint Petersburg,Developer,198000,"Works on ""Reopen Editor With"" integration."
+Alan Drake,Novosibirsk,Tester,140000,Checks descending numeric sorts.
+Violet Reed,Yekaterinburg,Technical Writer,148000,Updates release notes.
+Dion Perry,Kazan,Product Manager,201000,Reviews the onboarding flow.
+Elsa Lane,Perm,Security Engineer,197000,Checks local resource access.
+Frank Nash,Tomsk,Platform Engineer,203000,Monitors build queue times.
+Sofia Hyde,Samara,Developer,185000,Maintains the row density setting.
+Toby Hale,Moscow,Designer,166000,Reviews keyboard help text.
+Greta Wells,Saint Petersburg,Data Engineer,200000,Builds CSV export checks.
+Miles Grant,Novosibirsk,Support Engineer,144000,Documents common delimiter issues.
+Lara Woods,Yekaterinburg,Analyst,165000,Reviews monthly survey results.
+Pete Hall,Kazan,Developer,190000,Improves exact numeric comparisons.
+Anya Hunt,Perm,Tester,138000,
+Marc North,Tomsk,Technical Writer,144000,Documents search by column.
+Eve West,Samara,Product Manager,203000,Plans work on the source editor.
+Ray Bishop,Moscow,Security Engineer,214000,Reviews package contents.
+Sasha Blake,Saint Petersburg,Developer,194000,Maintains table warnings.
+Caleb Fox,Novosibirsk,Platform Engineer,207000,Investigates slow builds.
+Ava West,Yekaterinburg,Designer,161000,Checks screen reader labels.
+Rory Marsh,Kazan,Data Engineer,192000,"Tracks late, missing and duplicate records."
+Mira Cook,Perm,Support Engineer,142000,Investigates reports about large exports.
+Ethan Lake,Tomsk,Analyst,160000,Compiles recurring support topics.
+Hope Dean,Samara,Developer,180000,Maintains the text colors setting.
+Kian Ross,Moscow,Tester,148000,Tests search across multiple pages.
+Lisa Gill,Saint Petersburg,Technical Writer,150000,Maintains the install guide.
+Andy Kane,Novosibirsk,Product Manager,200000,Reviews the next release checklist.
+Thea Mark,Yekaterinburg,Security Engineer,202000,Reviews updates to the parser.
+Zane Lowe,Kazan,Platform Engineer,206000,Keeps the packaging tools current.
+Amy May,Perm,Developer,189000,Handles source jumps after sorting.
+Reese Cook,Tomsk,Designer,154000,Checks selected cell styling.
+Helen Bell,Samara,Data Engineer,191000,Designs fixtures for import testing.
+Dean Marsh,Moscow,Support Engineer,152000,Handles deployment questions.
+Willa Stone,Saint Petersburg,Analyst,169000,Checks sample sizes in reports.
+Jay Ward,Novosibirsk,Developer,188000,Maintains the delimiter selector.
+Tara North,Yekaterinburg,Tester,143000,Verifies tab-separated multiline fields.
+Hugh Fry,Kazan,Technical Writer,147000,Updates the settings reference.
+Ivy Dale,Perm,Product Manager,199000,Plans customer feedback sessions.
+Leonard Hall,Tomsk,Platform Engineer,205000,Tests the release artifacts.

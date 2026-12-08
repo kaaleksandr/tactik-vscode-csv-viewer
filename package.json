@@ -1,0 +1,57 @@
+{
+  "name": "tactik-vscode-csv-viewer",
+  "displayName": "tactik-vscode-csv-viewer",
+  "description": "View CSV and TSV files as color-coded text or as a searchable, sortable table.",
+  "version": "0.2.3",
+  "publisher": "local-csv-tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaaleksandr/tactik-vscode-csv-viewer.git"
+  },
+  "license": "Apache-2.0",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other", "Programming Languages"],
+  "main": "./src/extension.js",
+  "activationEvents": ["onLanguage:csv", "onLanguage:tsv"],
+  "scripts": {
+    "dependencies": "node scripts/clean-lock-version.js",
+    "prepare": "node scripts/clean-lock-version.js && node scripts/install-tag-hook.js",
+    "vscode:prepublish": "node scripts/sync-version.js",
+    "test": "node --test",
+    "check": "node --check src/extension.js && node --check src/csv.js && node --check media/table.js",
+    "package": "vsce package --no-rewrite-relative-links"
+  },
+  "devDependencies": { "@vscode/vsce": "^3.6.0", "jsonc-parser": "^3.3.1", "semver": "^7.8.6" },
+  "contributes": {
+    "languages": [
+      { "id": "csv", "aliases": ["CSV", "csv"], "extensions": [".csv"] },
+      { "id": "tsv", "aliases": ["TSV", "tsv"], "extensions": [".tsv"] }
+    ],
+    "commands": [
+      { "command": "csvDualViewer.openTable", "title": "CSV: Open Table", "icon": "$(table)" },
+      { "command": "csvDualViewer.openText", "title": "CSV: Open Text", "icon": "$(file-code)" }
+    ],
+    "customEditors": [{
+      "viewType": "csvDualViewer.table",
+      "displayName": "CSV: Table",
+      "selector": [{ "filenamePattern": "*.csv" }, { "filenamePattern": "*.tsv" }],
+      "priority": "option"
+    }],
+    "menus": {
+      "editor/title": [
+        { "command": "csvDualViewer.openTable", "when": "resourceExtname == .csv || resourceExtname == .tsv", "group": "navigation" },
+        { "command": "csvDualViewer.openText", "when": "activeCustomEditorId == csvDualViewer.table", "group": "navigation" }
+      ],
+      "explorer/context": [{ "command": "csvDualViewer.openTable", "when": "resourceExtname == .csv || resourceExtname == .tsv", "group": "navigation" }]
+    },
+    "configuration": {
+      "title": "tactik-vscode-csv-viewer",
+      "properties": {
+        "csvDualViewer.delimiter": { "type": "string", "scope": "resource", "enum": ["auto", ",", ";", "\t", "|"], "default": "auto", "description": "Select the field delimiter. Auto detects it from the contents of CSV files and uses tabs for TSV files." },
+        "csvDualViewer.hasHeader": { "type": "boolean", "scope": "resource", "default": true, "description": "Use the first record as the table header." },
+        "csvDualViewer.colorize": { "type": "boolean", "scope": "resource", "default": true, "description": "Color-code columns in the text editor." },
+        "csvDualViewer.maxFileSizeMB": { "type": "number", "scope": "resource", "default": 10, "minimum": 1, "maximum": 100, "description": "Set the maximum file size in MB for table view and column highlighting. Larger files can still be opened in the text editor." }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!docs/demo.gif
+!examples/*.csv
+!src/**
+!media/**
