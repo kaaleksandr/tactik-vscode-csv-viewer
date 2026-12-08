@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0
+
+- First stable release of `tactik-vscode-csv-viewer`. Edit CSV and TSV files with color-coded columns, or browse them in a searchable, sortable table. Select a record number to jump to its source in the text editor.
+
 ## 0.2.3
 
 - Renamed the extension and its VSIX package to `tactik-vscode-csv-viewer`. Existing settings, keybindings and editor associations keep their identifiers.

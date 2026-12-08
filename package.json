@@ -2,7 +2,7 @@
   "name": "tactik-vscode-csv-viewer",
   "displayName": "tactik-vscode-csv-viewer",
   "description": "View CSV and TSV files as color-coded text or as a searchable, sortable table.",
-  "version": "0.2.3",
+  "version": "1.0.0",
   "publisher": "local-csv-tools",
   "repository": {
     "type": "git",
